@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:14:15+00:00",
+  "generated_at": "2026-11-30T16:55:36+00:00",
   "event_count": 4,
   "sources": [
     {
@@ -7,21 +7,21 @@
       "count": 0,
       "name": "UN Youth Office",
       "url": "https://www.un.org/youthaffairs/en/events",
-      "seconds": 7.0
+      "seconds": 4.7
     },
     {
       "status": "ok",
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 14.6
+      "seconds": 108.5
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 15.6
+      "seconds": 16.3
     },
     {
       "status": "error",
@@ -44,21 +44,22 @@
       "count": 1,
       "name": "ECOSOC",
       "url": "https://ecosoc.un.org/en/events",
-      "seconds": 1.2
+      "seconds": 1.7
     },
     {
-      "status": "ok",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='sdgs.un.org', port=443): Max retries exceeded with url: /events (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sdgs.un.org', port=443): Read timed out. (read timeout=",
       "count": 0,
       "name": "UN SDGs",
       "url": "https://sdgs.un.org/events",
-      "seconds": 0.3
+      "seconds": 95.1
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN Web TV",
       "url": "https://webtv.un.org/en/schedule",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "status": "error",
@@ -73,7 +74,7 @@
       "count": 1,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 1.3
+      "seconds": 1.2
     },
     {
       "status": "error",
@@ -81,14 +82,14 @@
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 0.5
+      "seconds": 1.8
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFPA",
       "url": "https://www.unfpa.org/events",
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -96,7 +97,7 @@
       "count": 0,
       "name": "UNDP",
       "url": "https://www.undp.org/events",
-      "seconds": 0.4
+      "seconds": 0.1
     },
     {
       "status": "error",
@@ -111,14 +112,14 @@
       "count": 0,
       "name": "UN-Habitat",
       "url": "https://unhabitat.org/events",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "status": "error",
@@ -126,7 +127,7 @@
       "count": 0,
       "name": "UN Women",
       "url": "https://www.unwomen.org/en/news-stories/events",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -134,7 +135,7 @@
       "count": 0,
       "name": "ILO",
       "url": "https://www.ilo.org/events-and-meetings",
-      "seconds": 1.2
+      "seconds": 0.6
     },
     {
       "status": "ok",
