@@ -1,5 +1,5 @@
 window.UN_YOUTH_EVENTS = {
-  "generated_at": "2026-11-30T16:55:36+00:00",
+  "generated_at": "2026-12-01T23:51:54+00:00",
   "event_count": 4,
   "sources": [
     {
@@ -7,21 +7,21 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Youth Office",
       "url": "https://www.un.org/youthaffairs/en/events",
-      "seconds": 4.7
+      "seconds": 1.7
     },
     {
       "status": "ok",
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 108.5
+      "seconds": 16.3
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 16.3
+      "seconds": 14.0
     },
     {
       "status": "error",
@@ -37,29 +37,28 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN DESA",
       "url": "https://social.desa.un.org/events",
-      "seconds": 0.2
+      "seconds": 0.8
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC",
       "url": "https://ecosoc.un.org/en/events",
-      "seconds": 1.7
+      "seconds": 0.9
     },
     {
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='sdgs.un.org', port=443): Max retries exceeded with url: /events (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sdgs.un.org', port=443): Read timed out. (read timeout=",
+      "status": "ok",
       "count": 0,
       "name": "UN SDGs",
       "url": "https://sdgs.un.org/events",
-      "seconds": 95.1
+      "seconds": 0.1
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN Web TV",
       "url": "https://webtv.un.org/en/schedule",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "status": "error",
@@ -74,7 +73,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 1,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 1.2
+      "seconds": 1.0
     },
     {
       "status": "error",
@@ -82,7 +81,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 1.8
+      "seconds": 1.3
     },
     {
       "status": "ok",
@@ -97,7 +96,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNDP",
       "url": "https://www.undp.org/events",
-      "seconds": 0.1
+      "seconds": 0.4
     },
     {
       "status": "error",
@@ -105,7 +104,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Volunteers",
       "url": "https://www.unv.org/events",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "status": "ok",
@@ -119,7 +118,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 0.9
+      "seconds": 0.6
     },
     {
       "status": "error",
@@ -127,7 +126,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Women",
       "url": "https://www.unwomen.org/en/news-stories/events",
-      "seconds": 0.3
+      "seconds": 0.6
     },
     {
       "status": "error",
@@ -135,35 +134,35 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "ILO",
       "url": "https://www.ilo.org/events-and-meetings",
-      "seconds": 0.6
+      "seconds": 0.5
     },
     {
       "status": "ok",
       "count": 0,
       "name": "WHO",
       "url": "https://www.who.int/news-room/events",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "status": "ok",
       "count": 0,
       "name": "ITU",
       "url": "https://www.itu.int/en/events/Pages/default.aspx",
-      "seconds": 1.8
+      "seconds": 1.6
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNCCD",
       "url": "https://www.unccd.int/events/other-meetings-events",
-      "seconds": 0.8
+      "seconds": 1.1
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFCCC",
       "url": "https://unfccc.int/calendar",
-      "seconds": 0.9
+      "seconds": 1.9
     }
   ],
   "events": [
@@ -182,14 +181,14 @@ window.UN_YOUTH_EVENTS = {
     {
       "title": "Department of Economic and Social Affairs",
       "url": "https://www.un.org/en/desa",
-      "start": "2026-11-09",
-      "end": "2026-11-20",
+      "start": "2026-12-01",
+      "end": null,
       "location": "",
       "description": "meta description",
       "source": "ECOSOC Youth Forum",
       "source_url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
       "organization": "un.org",
-      "id": "f088a63a462b"
+      "id": "ad691a3028c9"
     },
     {
       "title": "Youth Forum",
