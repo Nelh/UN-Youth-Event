@@ -1,6 +1,6 @@
 window.UN_YOUTH_EVENTS = {
-  "generated_at": "2026-12-08T16:42:41+00:00",
-  "event_count": 5,
+  "generated_at": "2026-12-09T18:57:33+00:00",
+  "event_count": 3,
   "sources": [
     {
       "status": "ok",
@@ -14,14 +14,14 @@ window.UN_YOUTH_EVENTS = {
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 14.3
+      "seconds": 14.1
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 14.7
+      "seconds": 14.5
     },
     {
       "status": "error",
@@ -29,7 +29,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Major Group for Children & Youth",
       "url": "https://www.unmgcy.org/events",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -37,7 +37,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN DESA",
       "url": "https://social.desa.un.org/events",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "status": "ok",
@@ -51,28 +51,28 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN SDGs",
       "url": "https://sdgs.un.org/events",
-      "seconds": 0.2
+      "seconds": 0.6
     },
     {
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "name": "UN Web TV",
       "url": "https://webtv.un.org/en/schedule",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN Indico",
       "url": "https://indico.un.org/export/categ/0.ics?from=-30d&to=%2B365d&limit=1000",
-      "seconds": 0.9
+      "seconds": 0.7
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 0.9
+      "seconds": 1.0
     },
     {
       "status": "error",
@@ -80,14 +80,14 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 1.2
+      "seconds": 1.4
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFPA",
       "url": "https://www.unfpa.org/events",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -95,7 +95,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNDP",
       "url": "https://www.undp.org/events",
-      "seconds": 0.1
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -103,21 +103,21 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Volunteers",
       "url": "https://www.unv.org/events",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN-Habitat",
       "url": "https://unhabitat.org/events",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 1.1
+      "seconds": 0.6
     },
     {
       "status": "error",
@@ -125,7 +125,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Women",
       "url": "https://www.unwomen.org/en/news-stories/events",
-      "seconds": 0.4
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -140,66 +140,42 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "WHO",
       "url": "https://www.who.int/news-room/events",
-      "seconds": 1.2
+      "seconds": 0.3
     },
     {
       "status": "ok",
       "count": 0,
       "name": "ITU",
       "url": "https://www.itu.int/en/events/Pages/default.aspx",
-      "seconds": 1.5
+      "seconds": 1.7
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNCCD",
       "url": "https://www.unccd.int/events/other-meetings-events",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFCCC",
       "url": "https://unfccc.int/calendar",
-      "seconds": 10.3
+      "seconds": 31.5
     }
   ],
   "events": [
     {
       "title": "Department of Economic and Social Affairs",
       "url": "https://www.un.org/en/desa",
-      "start": "2026-12-08",
+      "start": "2026-12-09",
       "end": null,
       "location": "",
       "description": "meta description",
       "source": "ECOSOC Youth Forum",
       "source_url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
       "organization": "un.org",
-      "id": "9600705247fb"
-    },
-    {
-      "title": "UN Youth Townhall, Opening plenary: Building a more inclusive and connected future with young people (Heidelberg, Germany)",
-      "url": "https://webtv.un.org/en/asset/k1e/k1eujw0t18",
-      "start": "2026-12-08",
-      "end": null,
-      "location": "",
-      "description": "2026-12-08T08:00:00-05:00 03 00 am Meetings & Events A space to connect and shape what comes next | Young people, organizations, institutions and partners from around the world are invited to join for the UN Youth Townhall in Heidelberg, Germany, taking place from 8 to 10 December 2026.",
-      "source": "UN Web TV",
-      "source_url": "https://webtv.un.org/en/schedule",
-      "organization": "webtv.un.org",
-      "id": "a4d7c215894c"
-    },
-    {
-      "title": "Water and Youth: Towards a Water-resilient Future - SDG Media Zone, 2026 UN Water Conference",
-      "url": "https://webtv.un.org/en/asset/k1p/k1p1peu9k8",
-      "start": "2026-12-08",
-      "end": null,
-      "location": "",
-      "description": "2026-12-08T10:00:00-05:00 05 00 am Conferences Young people are not just inheriting the global water crisis—they are actively redesigning how we understand, monitor, and protect our most vital resource.",
-      "source": "UN Web TV",
-      "source_url": "https://webtv.un.org/en/schedule",
-      "organization": "webtv.un.org",
-      "id": "5ac1449c7c3b"
+      "id": "817fc45d791a"
     },
     {
       "title": "Youth Forum",
