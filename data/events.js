@@ -1,27 +1,27 @@
 window.UN_YOUTH_EVENTS = {
-  "generated_at": "2026-12-10T20:52:51+00:00",
-  "event_count": 5,
+  "generated_at": "2026-12-11T21:57:24+00:00",
+  "event_count": 3,
   "sources": [
     {
       "status": "ok",
       "count": 0,
       "name": "UN Youth Office",
       "url": "https://www.un.org/youthaffairs/en/events",
-      "seconds": 3.7
+      "seconds": 2.0
     },
     {
       "status": "ok",
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 14.3
+      "seconds": 15.7
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 14.6
+      "seconds": 15.3
     },
     {
       "status": "error",
@@ -55,24 +55,24 @@ window.UN_YOUTH_EVENTS = {
     },
     {
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "name": "UN Web TV",
       "url": "https://webtv.un.org/en/schedule",
-      "seconds": 0.5
+      "seconds": 0.2
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN Indico",
       "url": "https://indico.un.org/export/categ/0.ics?from=-30d&to=%2B365d&limit=1000",
-      "seconds": 0.8
+      "seconds": 1.0
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 1.0
+      "seconds": 1.1
     },
     {
       "status": "error",
@@ -80,14 +80,14 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 0.3
+      "seconds": 0.8
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFPA",
       "url": "https://www.unfpa.org/events",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -95,7 +95,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNDP",
       "url": "https://www.undp.org/events",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "status": "error",
@@ -103,21 +103,21 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Volunteers",
       "url": "https://www.unv.org/events",
-      "seconds": 0.2
+      "seconds": 0.4
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN-Habitat",
       "url": "https://unhabitat.org/events",
-      "seconds": 0.3
+      "seconds": 0.4
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 0.7
+      "seconds": 0.6
     },
     {
       "status": "error",
@@ -133,35 +133,36 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "ILO",
       "url": "https://www.ilo.org/events-and-meetings",
-      "seconds": 0.5
+      "seconds": 1.0
     },
     {
       "status": "ok",
       "count": 0,
       "name": "WHO",
       "url": "https://www.who.int/news-room/events",
-      "seconds": 0.3
+      "seconds": 0.5
     },
     {
-      "status": "ok",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.itu.int', port=443): Max retries exceeded with url: /en/events/Pages/default.aspx (Caused by ResponseError('too many 500 error responses'))",
       "count": 0,
       "name": "ITU",
       "url": "https://www.itu.int/en/events/Pages/default.aspx",
-      "seconds": 1.5
+      "seconds": 5.3
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNCCD",
       "url": "https://www.unccd.int/events/other-meetings-events",
-      "seconds": 0.6
+      "seconds": 0.9
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFCCC",
       "url": "https://unfccc.int/calendar",
-      "seconds": 4.0
+      "seconds": 1.3
     }
   ],
   "events": [
@@ -176,30 +177,6 @@ window.UN_YOUTH_EVENTS = {
       "source_url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
       "organization": "un.org",
       "id": "8b4c6ad021ed"
-    },
-    {
-      "title": "Generations Shaping the Future of Water - Special Event, 2026 UN Water Conference",
-      "url": "https://webtv.un.org/en/asset/k1v/k1vw9x5y7l",
-      "start": "2026-12-10",
-      "end": null,
-      "location": "",
-      "description": "2026-12-10T07:00:00-05:00 02 00 am 02:22:10 Conferences Empowering the present and next generation of \"Water Changemakers\" | Special Event delivered by the Conference Co-Hosts",
-      "source": "UN Web TV",
-      "source_url": "https://webtv.un.org/en/schedule",
-      "organization": "webtv.un.org",
-      "id": "95bf14047417"
-    },
-    {
-      "title": "One Voice for Water: The Global Youth Water Declaration - SDG Media Zone, 2026 UN Water Conference",
-      "url": "https://webtv.un.org/en/asset/k19/k19zhv9cii",
-      "start": "2026-12-10",
-      "end": null,
-      "location": "",
-      "description": "2026-12-10T10:00:00-05:00 05 00 am 00:31:39 Conferences The session will spotlight the Global Youth Water Declaration, highlighting young people's priorities and recommendations for global water action.",
-      "source": "UN Web TV",
-      "source_url": "https://webtv.un.org/en/schedule",
-      "organization": "webtv.un.org",
-      "id": "8bbc313e84b2"
     },
     {
       "title": "Youth Forum",
