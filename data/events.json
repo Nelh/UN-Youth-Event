@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-13T19:55:18+00:00",
-  "event_count": 3,
+  "generated_at": "2026-12-14T22:37:16+00:00",
+  "event_count": 4,
   "sources": [
     {
       "status": "ok",
       "count": 0,
       "name": "UN Youth Office",
       "url": "https://www.un.org/youthaffairs/en/events",
-      "seconds": 3.8
+      "seconds": 1.9
     },
     {
       "status": "ok",
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 14.2
+      "seconds": 14.6
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 15.0
+      "seconds": 16.1
     },
     {
       "status": "error",
@@ -29,7 +29,7 @@
       "count": 0,
       "name": "UN Major Group for Children & Youth",
       "url": "https://www.unmgcy.org/events",
-      "seconds": 0.4
+      "seconds": 0.5
     },
     {
       "status": "error",
@@ -37,7 +37,7 @@
       "count": 0,
       "name": "UN DESA",
       "url": "https://social.desa.un.org/events",
-      "seconds": 0.2
+      "seconds": 0.1
     },
     {
       "status": "ok",
@@ -51,7 +51,7 @@
       "count": 0,
       "name": "UN SDGs",
       "url": "https://sdgs.un.org/events",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "status": "ok",
@@ -65,14 +65,15 @@
       "count": 0,
       "name": "UN Indico",
       "url": "https://indico.un.org/export/categ/0.ics?from=-30d&to=%2B365d&limit=1000",
-      "seconds": 0.9
+      "seconds": 1.3
     },
     {
-      "status": "ok",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /en/events (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
       "count": 0,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 0.9
+      "seconds": 5.8
     },
     {
       "status": "error",
@@ -80,7 +81,7 @@
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 0.2
+      "seconds": 0.8
     },
     {
       "status": "ok",
@@ -103,21 +104,21 @@
       "count": 0,
       "name": "UN Volunteers",
       "url": "https://www.unv.org/events",
-      "seconds": 0.1
+      "seconds": 0.0
     },
     {
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "name": "UN-Habitat",
       "url": "https://unhabitat.org/events",
-      "seconds": 0.3
+      "seconds": 1.6
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 1.0
+      "seconds": 1.3
     },
     {
       "status": "error",
@@ -125,7 +126,7 @@
       "count": 0,
       "name": "UN Women",
       "url": "https://www.unwomen.org/en/news-stories/events",
-      "seconds": 0.2
+      "seconds": 0.0
     },
     {
       "status": "error",
@@ -133,50 +134,49 @@
       "count": 0,
       "name": "ILO",
       "url": "https://www.ilo.org/events-and-meetings",
-      "seconds": 0.8
+      "seconds": 0.6
     },
     {
       "status": "ok",
       "count": 0,
       "name": "WHO",
       "url": "https://www.who.int/news-room/events",
-      "seconds": 0.5
+      "seconds": 0.1
     },
     {
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='www.itu.int', port=443): Max retries exceeded with url: /en/events/Pages/default.aspx (Caused by ResponseError('too many 500 error responses'))",
+      "status": "ok",
       "count": 0,
       "name": "ITU",
       "url": "https://www.itu.int/en/events/Pages/default.aspx",
-      "seconds": 5.3
+      "seconds": 2.7
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNCCD",
       "url": "https://www.unccd.int/events/other-meetings-events",
-      "seconds": 0.6
+      "seconds": 0.7
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFCCC",
       "url": "https://unfccc.int/calendar",
-      "seconds": 1.0
+      "seconds": 0.5
     }
   ],
   "events": [
     {
       "title": "Department of Economic and Social Affairs",
       "url": "https://www.un.org/en/desa",
-      "start": "2026-12-10",
+      "start": "2027-01-07",
       "end": null,
       "location": "",
       "description": "meta description",
       "source": "ECOSOC Youth Forum",
       "source_url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
       "organization": "un.org",
-      "id": "8b4c6ad021ed"
+      "id": "5d21e3cdcd9d"
     },
     {
       "title": "Youth Forum",
@@ -189,6 +189,18 @@
       "source_url": "https://ecosoc.un.org/en/events",
       "organization": "ecosoc.un.org",
       "id": "a9bd88f3e756"
+    },
+    {
+      "title": "13–15 April 2027 New York, United States of America Conference Physical Event ECOSOC Youth Forum",
+      "url": "https://unhabitat.org/events/ecosoc-youth-forum-1",
+      "start": "2027-04-15",
+      "end": null,
+      "location": "",
+      "description": "The ECOSOC Youth Forum will take place at United Nations Headquarters in New York from 13 to 17 April 2027.The Forum provides a global platform for dialogue",
+      "source": "UN-Habitat",
+      "source_url": "https://unhabitat.org/events",
+      "organization": "unhabitat.org",
+      "id": "88ff04872d98"
     },
     {
       "title": "International Youth Day 2027",
