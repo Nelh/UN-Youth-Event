@@ -1,27 +1,27 @@
 window.UN_YOUTH_EVENTS = {
-  "generated_at": "2026-12-14T22:37:16+00:00",
-  "event_count": 4,
+  "generated_at": "2026-12-16T01:10:04+00:00",
+  "event_count": 7,
   "sources": [
     {
       "status": "ok",
       "count": 0,
       "name": "UN Youth Office",
       "url": "https://www.un.org/youthaffairs/en/events",
-      "seconds": 1.9
+      "seconds": 7.7
     },
     {
       "status": "ok",
       "count": 2,
       "name": "UN DESA – Youth",
       "url": "https://social.desa.un.org/issues/youth/events",
-      "seconds": 14.6
+      "seconds": 18.6
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC Youth Forum",
       "url": "https://ecosoc.un.org/en/what-we-do/ecosoc-youth-forum",
-      "seconds": 16.1
+      "seconds": 18.0
     },
     {
       "status": "error",
@@ -29,7 +29,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Major Group for Children & Youth",
       "url": "https://www.unmgcy.org/events",
-      "seconds": 0.5
+      "seconds": 0.4
     },
     {
       "status": "error",
@@ -37,25 +37,25 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN DESA",
       "url": "https://social.desa.un.org/events",
-      "seconds": 0.1
+      "seconds": 2.0
     },
     {
       "status": "ok",
       "count": 1,
       "name": "ECOSOC",
       "url": "https://ecosoc.un.org/en/events",
-      "seconds": 1.0
+      "seconds": 1.2
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UN SDGs",
       "url": "https://sdgs.un.org/events",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "status": "ok",
-      "count": 0,
+      "count": 3,
       "name": "UN Web TV",
       "url": "https://webtv.un.org/en/schedule",
       "seconds": 0.2
@@ -68,12 +68,11 @@ window.UN_YOUTH_EVENTS = {
       "seconds": 1.3
     },
     {
-      "status": "error",
-      "error": "HTTPSConnectionPool(host='www.unesco.org', port=443): Max retries exceeded with url: /en/events (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without",
+      "status": "ok",
       "count": 0,
       "name": "UNESCO",
       "url": "https://www.unesco.org/en/events",
-      "seconds": 5.8
+      "seconds": 1.2
     },
     {
       "status": "error",
@@ -81,14 +80,14 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNICEF",
       "url": "https://www.unicef.org/events",
-      "seconds": 0.8
+      "seconds": 1.1
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFPA",
       "url": "https://www.unfpa.org/events",
-      "seconds": 0.3
+      "seconds": 0.2
     },
     {
       "status": "error",
@@ -96,7 +95,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UNDP",
       "url": "https://www.undp.org/events",
-      "seconds": 0.2
+      "seconds": 0.3
     },
     {
       "status": "error",
@@ -104,21 +103,21 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Volunteers",
       "url": "https://www.unv.org/events",
-      "seconds": 0.0
+      "seconds": 0.1
     },
     {
       "status": "ok",
       "count": 1,
       "name": "UN-Habitat",
       "url": "https://unhabitat.org/events",
-      "seconds": 1.6
+      "seconds": 1.3
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNEP",
       "url": "https://www.unep.org/events",
-      "seconds": 1.3
+      "seconds": 0.6
     },
     {
       "status": "error",
@@ -126,7 +125,7 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "UN Women",
       "url": "https://www.unwomen.org/en/news-stories/events",
-      "seconds": 0.0
+      "seconds": 0.2
     },
     {
       "status": "error",
@@ -134,38 +133,74 @@ window.UN_YOUTH_EVENTS = {
       "count": 0,
       "name": "ILO",
       "url": "https://www.ilo.org/events-and-meetings",
-      "seconds": 0.6
+      "seconds": 1.1
     },
     {
       "status": "ok",
       "count": 0,
       "name": "WHO",
       "url": "https://www.who.int/news-room/events",
-      "seconds": 0.1
+      "seconds": 0.2
     },
     {
       "status": "ok",
       "count": 0,
       "name": "ITU",
       "url": "https://www.itu.int/en/events/Pages/default.aspx",
-      "seconds": 2.7
+      "seconds": 1.5
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNCCD",
       "url": "https://www.unccd.int/events/other-meetings-events",
-      "seconds": 0.7
+      "seconds": 0.8
     },
     {
       "status": "ok",
       "count": 0,
       "name": "UNFCCC",
       "url": "https://unfccc.int/calendar",
-      "seconds": 0.5
+      "seconds": 8.9
     }
   ],
   "events": [
+    {
+      "title": "IGF Youth Media Roundtable with Joseph Gordon-Levitt",
+      "url": "https://webtv.un.org/en/asset/k1j/k1jywqpamn",
+      "start": "2026-12-15",
+      "end": null,
+      "location": "",
+      "description": "2026-12-15T14:00:00-05:00 09 00 am 01:30:34 Conferences The 21st meeting of the Internet Governance Forum (IGF 2026), takes place in Nairobi, Kenya, from 14 to 18 December 2026. The theme is \"Governing the Internet in the Age of Intelligence: Our Shared Responsibility\".",
+      "source": "UN Web TV",
+      "source_url": "https://webtv.un.org/en/schedule",
+      "organization": "webtv.un.org",
+      "id": "afb729186d0c"
+    },
+    {
+      "title": "Security Council Media Stakeout",
+      "url": "https://webtv.un.org/en/asset/k19/k19g4xzokl",
+      "start": "2026-12-15",
+      "end": null,
+      "location": "",
+      "description": "2026-12-15T19:30:00-05:00 02 30 pm Live Media Stakeouts 2:45pm: Ambassador Lewis G. Brown, Permanent Representative of Liberia to the United Nations, in his capacity as President of the Security Council will speak to reporters on the Maintenance of International Peace and Security: Youth, Peace and Security.",
+      "source": "UN Web TV",
+      "source_url": "https://webtv.un.org/en/schedule",
+      "organization": "webtv.un.org",
+      "id": "7766d850e20a"
+    },
+    {
+      "title": "Youth, Peace and Security - Security Council, 10299th meeting",
+      "url": "https://webtv.un.org/en/asset/k12/k12qtqq370",
+      "start": "2026-12-15",
+      "end": null,
+      "location": "",
+      "description": "2026-12-15T20:00:00-05:00 03 00 pm Live Security Council Maintenance of international peace and security: Youth, peace and security",
+      "source": "UN Web TV",
+      "source_url": "https://webtv.un.org/en/schedule",
+      "organization": "webtv.un.org",
+      "id": "ee045ed2f42a"
+    },
     {
       "title": "Department of Economic and Social Affairs",
       "url": "https://www.un.org/en/desa",
